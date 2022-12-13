@@ -1,0 +1,71 @@
+# Getting Started
+
+Before hopping in game, check out Alw's config! There are over 70 customization options including enabling advanced leather tanning, changing the amount of damage and attack speed for each weapon type, and armor options to make it feel more realistic!
+
+***
+
+## Forging Weapons
+
+**Note**: before forging weapons, you'll need access to a vanilla anvil and an Alw forge hammer.
+
+To forge weapons, start by hitting the forge hammer against your vanilla anvil. This will open the Weapon Forging Gui.  
+Making a completed weapon will require you to have a hot tool head of choice, as well as either a weapon handle, or long weapon handle depending on the desired weapon. To make a hot tool head, you'll need to put metal into the top slot, then click the Forge Weapon button. 
+
+**Forge Block**  
+
+***
+
+The forge block is crucial to making weapons that matter. Using either a basic or advanced forge and a bellows, heat your hot tool heads up. Once they are red-hot, they are malleable and ready to forge.
+
+Once you have your red-hot tool head, it's time to choose what weapon you want to make. Alw offers the following weapons:
+- Dagger
+- Kabutowari
+- Rapier
+- Talwar
+- Mace
+- Cleaver
+- Staff
+- Loingsword
+- Kodachi
+- Nodachi
+- Battleaxe
+- Zweihander
+- Sabre
+- Makhaira
+- Spear
+
+With your hot tool head in the top slot and metal in the bottom slot, click the button for the weapon that you'd like to make. To increase the stage of your hot tool head, pop it in the top slot and hit the forge weapon button. If you want a max quality weapon, you'll need to make sure you only forge it when it's hot!
+
+To finish your weapon up, you'll need at least 1 hot weapon handle. The following weapons require 2 hot weapon handles combined into a long weapon handle:
+- Battleaxe
+- Zweihander
+- Staff
+- Spear
+
+Once you have that, put the weapon head in the top slot, the weapon handle in the bottom slot, and click the Forge Weapon button.
+
+**Congratulations!** You've just made your first ALW weapon!
+
+***
+
+## Forging Armor
+
+Much the same as forging weapons, you'll need an anvil, a forge hammer, and some metal. Make your hot tool head as normal, then instead of making a weapon head, make either an armor plate or a chain ring. Making chain rings does not require additional metal, and makes 2 per craft. 3 chain rings makes 1 chain link, which is used in place of the armor plates for chain armor.
+
+With chain links or armor plates on hand, use the following recipes to make unbound chain or unbound plate armors. (O = armor plate or chain link, "-" = empty)
+- Helmet: 
+    > OOO  
+    > O-O
+- Chestplate:
+    > O-O  
+    > OOO  
+    > OOO  
+- Leggings:
+    > OOO  
+    > O-O  
+    > O-O  
+- Boots:
+    > O-O  
+    > O-O  
+
+To bind armors, you'll need to make a binding of choice. This will increase the durability of your armor, and will need to be applied to the unbound armor using the anvil and forge hammer.
