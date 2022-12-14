@@ -69,3 +69,29 @@ With chain links or armor plates on hand, use the following recipes to make unbo
     > O-O  
 
 To bind armors, you'll need to make a binding of choice. This will increase the durability of your armor, and will need to be applied to the unbound armor using the anvil and forge hammer.
+
+***
+
+## Leather Tanning
+This will vary heavily depending on config settings, so head over there and check what you currently have "Enable Advanced Leather Tanning" set to!
+
+If advanced leather tanning is _disabled(This is the default)_, all you'll need is a tanning rack and some untrimmed hide! Toss them together, and call it a day.
+
+If advanced leather tanning is _enabled_, you'll need the following:
+- Tanning Rack
+- Tanning Knife
+- Clay Drum
+- Untrimmed Hide
+- Water Bucket
+- Raw Salt
+- Milk of Lime
+- Magnesium Lactate
+
+**_Important Note: The clay drum can soak up to 64 items at once, you do NOT have to do them individually._**
+
+To craft Milk of Lime, you need to mix a bucket of milk with Dolomite.
+To craft magnesium lactate, just mix some water with quicklime. This can be done in-world or in a crafting table. 
+
+The first step is to use the tanning knife to trim your hide. Once the hide is trimmed, toss the water, raw salt, and trimmed hide into the clay drum to get cured hide. Note that this process takes a while and the hide will be sitting outside of the drum when ready.
+
+With cured hide in hand, toss it in the clay drum with some milk of lime to get limed hide. To delime the hide, you then need to let it soak in magnesium lactate. Then it can be tanned to get leather!
