@@ -89,6 +89,7 @@ If advanced leather tanning is _enabled_, you'll need the following:
 
 **_Important Note: The clay drum can soak up to 64 items at once, you do NOT have to do them individually._**
 
+To get diorite clay, you'll need to get some diorite clay powder, then put it in water in-world to make diorite clay, similar to concrete powder.
 To craft Milk of Lime, you need to mix a bucket of milk with Dolomite.
 To craft magnesium lactate, just mix some water with quicklime. This can be done in-world or in a crafting table. 
 
