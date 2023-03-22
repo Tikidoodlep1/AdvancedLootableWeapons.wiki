@@ -6,6 +6,7 @@ While much of the mod can be managed through the config file, there are certain 
 **_IMPORTANT NOTE:_** Alw refactored code to use JSON recipes for ALL containers in version 1.1.0-1.12.2 and any version prior will not work with the following information.
 
 The current JSON format for making any hot tool head recipes is as follows:  
+
 	{
 		"type": "advancedlootableweapons:forge_tool_head",
 	
