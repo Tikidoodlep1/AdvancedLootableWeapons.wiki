@@ -1,5 +1,3 @@
-# This is not released yet and still in the works for the next update!!  
-  
 # Modifying Advanced Lootable Weapons
 While much of the mod can be managed through the config file, there are certain aspects that can only be changed with the addition of crafting recipes for existing containers or the modification of crafting recipes for containers. This section will be about the JSON format of ALW recipes, as well as how to change or add recipes to any existing crafting container(This excludes the forge, as it's not used for crafting). 
 
