@@ -36,6 +36,29 @@ Once you have your red-hot tool head, it's time to choose what weapon you want t
 
 With your hot tool head in the top slot and metal in the bottom slot, click the button for the weapon that you'd like to make. To increase the stage of your hot tool head, pop it in the top slot and hit the forge weapon button. If you want a max quality weapon, you'll need to make sure you only forge it when it's hot!
 
+Once your hot weapon head is at it's max stage, you'll need to quench it. There are two different ways to quench weapons, and the used method depends on the weapon type. The weapons that need clay are as follows:
+ - Kabutowari
+ - Talwar
+ - Nodachi
+ - Kodachi
+ - Makhaira
+ - Spear
+
+The weapons that don't need clay are:
+ - Dagger
+ - Rapier
+ - Mace
+ - Cleaver
+ - Longsword
+ - Battleaxe
+ - Zweihander
+ - Staff
+ - Sabre
+
+To make the clay for your clay quenched weapons, you'll need 2 clay balls, 2 granite or feldspar powder, 3 charcoal powder, and 2 buckets of water. The recipe for clay quenching mix is 1 clay ball, 1 granite or felspar powder, 1 charcoal powder, and 1 bucket of water. The recipe for clay quenching slip is 1 clay ball, 1 granite or felspar powder, 2 charcoal powder, and 1 bucket of water. Both of these recipes are shapeless.
+
+Craft your hot weapon head with 1 of each of these, then set your drum up by putting water in it and putting fire, lava, or a hot liquid below it. Toss your weapon head in and when the sizzling and particles stop, it'll be quenched and ready for the next step!
+
 To finish your weapon up, you'll need at least 1 hot weapon handle. The following weapons require 2 hot weapon handles combined into a long weapon handle:
 - Battleaxe
 - Zweihander
