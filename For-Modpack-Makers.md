@@ -41,3 +41,9 @@ Here is everything available to you for ContentTweaker:
 >
 > - Recipe usage: Use this recipe if you want to make a tool from AdvancedLootableWeapons. Much like the `addToolHeadRecipe`, the recipe checks materials and adds durability and extra damage based on any input `ItemHotToolHead`s durability. Note that this recipe type will error if the output is not a tool or weapon from AdvancedLootableWeapons.
 
+- `addArmorPlateRecipe(String name, String button, int exp, IItemStack output, IIngredient[] inputs, String block)`
+> - int exp: This is the amount of exp POINTS that the player gets from the recipe, not levels.
+> - Has room for 2 inputs.
+> - String block: This is optional, and can be left as `""`. This adds the ability to check a specific block when getting the recipe. If the blocks don't match, then it won't be made. Note that the block should be formatted like a ResourceLocation but in a string instead. Ex. "minecraft:anvil" for the vanilla anvil.
+>
+> - Recipe usage: Use this recipe if you want to make an `ItemArmorPlate`. The recipe matches materials, and transfers durability NBT from hot tool heads in the inputs.
