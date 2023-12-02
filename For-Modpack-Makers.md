@@ -1,35 +1,25 @@
 # Modifying Advanced Lootable Weapons
-While much of the mod can be managed through the config file, there are certain aspects that can only be changed with the addition of crafting recipes for existing containers or the modification of crafting recipes for containers. This section will be about the JSON format of ALW recipes, as well as how to change or add recipes to any existing crafting container(This excludes the forge, as it's not used for crafting). 
+While much of the mod can be managed through the config file, there are certain aspects that can only be changed with external tools like ContentTweaker or CraftTweaker.
+Luckily for you, ALW natively supports CraftTweaker compatibility! If you're on team ContentTweaker, don't fret. ALT has you covered!
 
-**_IMPORTANT NOTE:_** Alw refactored code to use JSON recipes for ALL containers in version 1.1.0-1.12.2 and any version prior will not work with the following information.
+Here is everything available to you for ContentTweaker:
 
-The current JSON format for making any hot tool head recipes is as follows:  
+***
 
-	{
-		"type": "advancedlootableweapons:forge_tool_head",
-	
-		"button": "dagger",
-		"ingredients":
-		[
-			{
-				"item": "advancedlootableweapons:hot_tool_head",
-				"data": 32767
-			},
-			{
-				"slot": "metal"
-			}
-		],
-		"exp": 2,
-  
-  		"result": {
-    		"item": "advancedlootableweapons:dagger_hot_tool_head",
-    		"data": 0
-  		}
-    }  
+## Imports
+* `mods.advancedlootableweapons.AlwTweaker`
+ > This import gives you access to the tiki.advancedlootableweapons.compat.crafttweaker.ZenDynamicAlwResources class. This import can _only_ be used for CraftTweaker.
+- `mods.advancedlootabletweaker.AlwContentTweaker`
+ > This import gives you access to the tiki.advancedlootabletweaker.compat.contenttweaker.DynamicAltResources class. This import can _only_ be used for ContentTweaker.
 
-Let's address all of the above fields:  
-- "type": This is as normal with JSON recipes, but the recipe type needs to be set to "advancedlootableweapons:forge_tool_head" so the game knows that we're trying to make a hot tool head!  
-- "button": This should be labeled with the button name you're trying to use. For example, in the above recipe we're trying to make a base hot tool head into a dagger hot tool head. We have to set the button field to dagger otherwise the talwar button might output a dagger hot tool head, since they would have a matching recipe otherwise.  
-- "ingredients": This follows as standard for any shapeless recipe with one exception. You can sub "slot": "metal" for any ingredient place and it means any accepted metal for the forge. This is used because we might not know what material a part is made out of, so that check will be done internally if this is used. Alternatively, you can use "slot": "empty" to leave an empty ingredient in place of something for a slot.
-- "exp": This is a number that represents how many exp **_points_** the player should get for making this recipe. This is not levels.
-- "result": This is a standard result field, and should be used as per any shapeless recipe result.
+## Recipes
+- `addArmorBindingRecipe(String name, String group, String button, IItemStack output, IIngredient[] inputs, String block)`
+ > Parameters:
+ > - String name: This is just the name of the recipe for the registry. This can be anything, but generally should make sense. Name needs to be unique to the recipe.
+ > - String group: This is the recipe group. That means for things like Carpet, where the different colors appear in the Minecraft recipe book and cycle, the group will cycle through all recipes in each group.
+ > - String button: This needs to be a button in an Anvil's GUI. The default buttons are `"dagger"`, `"kabutowari"`, `"talwar"`, `"rapier"`, `"mace"`, `"cleaver"`, `"staff"`, `"longsword"`, `"kodachi"`, `"nodachi"`, `"battleaxe"`, `"zweihander"`, `"sabre"`, `" makhaira"`, `"spear"`, `"chain"`, `"armor plate"`, `"handle"`, and `"forge weapon"`.
+ > - IItemStack output: This is the IItemStack that the recipe makes.
+ > - IIngredient input: These are the IIngredients that are the inputs. The Anvil GUI only has 2 inputs. Any more and there will be an error.
+ > - String block: This is optional, and can be left as `""`. This adds the ability to check a specific block when getting the recipe. If the blocks don't match, then it won't be made. Note that the block should be formatted like a ResourceLocation but in a string instead. Ex. "minecraft:anvil" for the vanilla anvil.
+ >
+ > - Recipe usage: Use this recipe if you want to bind an ItemUnboundArmor with an ItemArmorBinding. This recipe transfers the binding used and the extra durability from the binding. For this to work properly, the result must be an ArmorBonusesBase and one of the inputs must be an ItemArmorBinding.
