@@ -78,7 +78,8 @@ Luckily for you, ALW natively supports CraftTweaker compatibility! If you're on 
 >
 > - Recipe usage: Use this recipe for quenching things that needs quenching. This recipe passes the NBT boolean `"quenched"` as true to the output.
 
-#### Note that I don't have a method to remove recipes from ALW - This can be achieved with the normal CraftTweaker methods! Check out their documentation on it [here](https://docs.blamejared.com/1.12/en/Vanilla/Recipes/Crafting/Recipes_Crafting_Table#remove-by-name). You can find the registry name of all of my recipes [here](https://github.com/Tikidoodlep1/AdvancedLootableWeapons/tree/1.12.2/src/main/resources/assets/advancedlootableweapons/recipes). The name you need to use is the name of the file you wish to remove.
+### Note 
+- I don't have a method to remove recipes from ALW - This can be achieved with the normal CraftTweaker methods! Check out their documentation on it [here](https://docs.blamejared.com/1.12/en/Vanilla/Recipes/Crafting/Recipes_Crafting_Table#remove-by-name). You can find the registry name of all of my recipes [here](https://github.com/Tikidoodlep1/AdvancedLootableWeapons/tree/1.12.2/src/main/resources/assets/advancedlootableweapons/recipes). The name you need to use is the name of the file you wish to remove.
 
 ## Helper Methods
 - `setFuelListForBlock(IIngredient[] fuels, String block)`
